@@ -1,3 +1,10 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/tv",
+      "destination": "https://casa-karaya-admin.vercel.app/WelcomeTV.apk",
+      "permanent": false
+    }
+  ]
 }
