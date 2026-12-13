@@ -294,7 +294,7 @@ function renderHero(content) {
   const site = content.site || {};
   heroEyebrow.textContent = site.location || 'Evaristo Morales · Santo Domingo';
   heroTitle.textContent = site.heroTitle || 'Apartment Guide';
-  heroSubtitle.innerHTML = `${escapeHtml(site.heroNote || 'Named for the Taíno moon goddess.')}<br />${escapeHtml(site.heroSubtitle || 'Your home, illuminated.')}`;
+  heroSubtitle.textContent = 'Your home, illuminated.';
   heroCta.textContent = site.ctaLabel || 'Explore the Guide';
   footerName.textContent = site.name || 'Casa Karaya';
   footerLocation.innerHTML = `${escapeHtml(site.location || 'Evaristo Morales · Santo Domingo')}<br />Dominican Republic`;
